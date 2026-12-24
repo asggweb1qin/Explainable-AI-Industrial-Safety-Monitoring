@@ -1,0 +1,79 @@
+{
+  "data_source": "synthetic_demo",
+  "interpretation": "Agreement with fictional rules on held-out synthetic scenarios, not real-world predictive accuracy.",
+  "seed": 42,
+  "scenario_count": 2997,
+  "training_count": 2397,
+  "test_count": 600,
+  "class_counts": {
+    "Medium": 1300,
+    "Low": 1120,
+    "High": 577
+  },
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "classification_report": {
+    "Low": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 224.0
+    },
+    "Medium": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 260.0
+    },
+    "High": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 116.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 600.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 600.0
+    }
+  },
+  "confusion_matrix_labels": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "confusion_matrix": [
+    [
+      224,
+      0,
+      0
+    ],
+    [
+      0,
+      260,
+      0
+    ],
+    [
+      0,
+      0,
+      116
+    ]
+  ],
+  "demo_rules": {
+    "temperature_at_least_35_demo_points": 1,
+    "humidity_at_least_80_demo_points": 1,
+    "simulated_gas_event_points": 2,
+    "vibration_event_points": 1,
+    "any_helmet_violation_points": 2,
+    "low_max_score": 1,
+    "medium_max_score": 3
+  }
+}
