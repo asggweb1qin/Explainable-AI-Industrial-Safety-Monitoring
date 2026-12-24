@@ -1,0 +1,34 @@
+CP2 SIDEBAR ICON FIX — CONSOLIDATED UI UPDATE
+==========================================
+The previous design could show solid icon squares if the CSS loaded
+with different navigation-widget keys. This release uses explicit
+keyed navigation containers and transparent SVG backgrounds. Unmatched
+keys do not display a square. The native Auto Refresh switch is
+included in app.py. No external icon fonts or web assets are required.
+
+1. Stop Streamlit (Ctrl+C). Back up changed Python files.
+2. Extract this ZIP and copy the included .py files and
+   export_requirements.txt into the existing Industrial-Safety-Project
+   folder, replacing matching files. Do not copy them into a nested
+   folder. This includes the previous date/export/review UI updates.
+   Leave console_assets, databases, MQTT, model, firmware and camera
+   files unchanged.
+3. From the project folder in the activated VS Code .venv run:
+   Select-String -Path .\app.py -Pattern 'cp2_nav_icon','sidebar.toggle'
+   Both lines should be found. If they are missing, the new app.py is
+   not in the folder you are launching.
+4. No new packages are needed if previous exports work. Start:
+
+python -m streamlit run app.py --theme.base light --theme.primaryColor "#146D80" --theme.backgroundColor "#F2F5F8" --theme.secondaryBackgroundColor "#FFFFFF" --theme.textColor "#172B40" --client.toolbarMode minimal
+
+5. Open localhost:8501. Press Ctrl+F5, and use Ctrl+0 for normal browser
+   zoom if needed. Verify the six icons, active state and Auto Refresh
+   switch. Event History intentionally uses manual refresh.
+6. Verify the Review action cards and four export formats are still
+   available. Previous date filters, review data and device functions
+   are unchanged.
+
+55 automated tests passed, including static SVG/target checks and the
+earlier regression tests. Live browser verification was not available
+in the development environment (no working Chromium/Streamlit install).
+Please confirm the actual visual result on your laptop.
