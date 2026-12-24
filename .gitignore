@@ -1,0 +1,52 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Development environments
+.vscode/
+.idea/
+
+# Temporary files and backups
+*.bak
+*.tmp
+*.log
+*.zip
+*before_warning*
+*before_risk*
+
+# Private configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.h
+
+# Local databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Generated reports
+exports/
+
+# Large training datasets
+datasets/
+
+# Unnecessary training checkpoints
+**/last.pt
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# macOS system files
+.DS_Store
