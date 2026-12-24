@@ -13,9 +13,9 @@
 
 // HOME Wi-Fi: ESP32 and laptop join the same router.
 // Enter your own private Wi-Fi credentials locally before uploading.
-const char* ssid = "YeokPeng";
-const char* password = "KSC4247CYP015";
-const char* mqtt_server = "192.168.0.3";  // Confirm laptop IPv4 with ipconfig.
+const char* ssid = "wifiname";
+const char* password = "wifipassword";
+const char* mqtt_server = "ipaddress";  // Confirm laptop IPv4 with ipconfig.
 
 const int mqtt_port = 1883;
 
